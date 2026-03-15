@@ -1,27 +1,27 @@
 
 #pragma once
+
 enum charybdis_keymap_layers {
-    LAYER_BASE=0,
-    LAYER_LOWER,
-    LAYER_RAISE,
-    _APT ,
-    _BASE,
+    _BASE = 0,
+    _NO_HOMEROW,
+    _HDP,
     _NUM,
     _SYM,
     _NAV,
-    _MED,
     _FUN,
-    _PNT,
-    _SFT,
-    _NAV2,
-    _WNAV,
-
+    _MED,
 };
+
+/* OSL helpers for layers */
 #define SYM OSL(_SYM)
 #define NAV OSL(_NAV)
-#define SYS OSL(_SYS)
 #define FUN OSL(_FUN)
+#define MED OSL(_MED)
+#define NHROW OSL(_NO_HOMEROW)
+#define HDP OSL(_HDP)
 #define NUM OSL(_NUM)
+#define BASE OSL(_BASE)
+#define SYS OSL(_SYS)
 #define SFTL OSL(_SFT)
 #define SFT OSM(MOD_LSFT)
 #define ALT OSM(MOD_LALT)
